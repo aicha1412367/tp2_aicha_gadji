@@ -6,12 +6,12 @@
   font-style: normal;
 }
 .lightZone{
-    background-color: rgb(225, 232, 248);
+    /*background-color: rgb(225, 232, 248);*/
     color: rgb(9, 31, 80);
 }
 #darkZone{
     color: rgb(225, 232, 248);
-    background-color: rgb(9, 31, 80);
+    /*background-color: rgb(9, 31, 80);*/
 }
 .lightZone h1{
     
